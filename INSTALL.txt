@@ -1,0 +1,9 @@
+# 安装模型议事厅社区美术包（非商业）
+
+将 `characters/` 目录复制到主程序仓库的 `frontend/roundtable/assets/characters/`，然后重启服务（静态资源无需重启，刷新页面即可）。
+
+主程序：https://github.com/Lx1ao0v0/model-council
+
+美术包：https://github.com/Lx1ao0v0/model-council-art
+
+许可：CC BY-NC-SA 4.0，非商业使用，保留署名，衍生图片同许可。
